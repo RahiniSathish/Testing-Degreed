@@ -203,4 +203,55 @@ No downloads, no manual copying - completely automatic! 🚀
 
 ---
 
+## 🔐 GitHub Repository Setup
+
+This project is configured to push to: **https://github.com/RahiniSathish/Testing-Degreed.git**
+
+### To Push to GitHub:
+
+**Option 1: Using Personal Access Token (Recommended)**
+
+1. Go to: https://github.com/settings/tokens
+2. Click **"Generate new token"** → **"Generate new token (classic)"**
+3. Give it a name (e.g., "Dashboard Project")
+4. Select scope: **"repo"** (full control)
+5. Click **"Generate token"**
+6. Copy the token
+7. Run these commands:
+   ```bash
+   git remote set-url origin https://YOUR_TOKEN@github.com/RahiniSathish/Testing-Degreed.git
+   git push -u origin main
+   ```
+
+**Option 2: Using SSH Keys**
+
+1. Generate SSH key:
+   ```bash
+   ssh-keygen -t ed25519 -C "your_email@example.com"
+   # Press Enter to accept default location
+   ```
+
+2. Copy your public key:
+   ```bash
+   cat ~/.ssh/id_ed25519.pub
+   ```
+
+3. Add to GitHub:
+   - Go to: https://github.com/settings/keys
+   - Click **"New SSH key"**
+   - Paste your key and save
+
+4. Push:
+   ```bash
+   git push -u origin main
+   ```
+
+### Current Status:
+✅ Git repository initialized  
+✅ All files committed  
+✅ Remote configured  
+⏳ Waiting for authentication to push
+
+---
+
 **Built with React, Node.js, WebSocket, and Google Sheets** ✨
